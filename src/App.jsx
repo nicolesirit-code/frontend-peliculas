@@ -1,8 +1,8 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
 
-// Todas las rutas ahora empiezan con minúscula
-import ListaGeneros from './pages/generos/ListaGeneros';
+// Ojo: 'Generos' va con G mayúscula, y el archivo es 'ListaGeneros'
+import ListaGeneros from './pages/Generos/ListaGeneros';
 import ListaDirectores from './pages/directores/ListaDirectores';
 import ListaTipos from './pages/tipos/ListaTipos';
 import ListaProductoras from './pages/productoras/ListaProductoras';
