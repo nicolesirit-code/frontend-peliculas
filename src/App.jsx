@@ -1,10 +1,12 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
-import ListaGeneros from './pages/Generos/ListaGeneros';
-import ListaDirectores from './pages/Directores/ListaDirectores';
-import ListaTipos from './pages/Tipos/ListaTipos';
-import ListaProductoras from './pages/Productoras/ListaProductoras';
-import ListaMedia from './pages/Media/ListaMedia';
+
+// Todas las rutas ahora empiezan con minúscula
+import ListaGeneros from './pages/generos/ListaGeneros';
+import ListaDirectores from './pages/directores/ListaDirectores';
+import ListaTipos from './pages/tipos/ListaTipos';
+import ListaProductoras from './pages/productoras/ListaProductoras';
+import ListaMedia from './pages/media/ListaMedia';
 
 function Home() {
   return (
@@ -22,7 +24,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/generos" element={<ListaGeneros />} />
-        <Route path="/directores" element={<ListaDirectores />} /> {/* <-- Aquí estaba el error de tipeo */}
+        <Route path="/directores" element={<ListaDirectores />} />
         <Route path="/tipos" element={<ListaTipos />} />
         <Route path="/productoras" element={<ListaProductoras />} />
         <Route path="/media" element={<ListaMedia />} />
@@ -31,4 +33,4 @@ function App() {
   );
 }
 
-export default App; 
+export default App;
