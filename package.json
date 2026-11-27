@@ -10,7 +10,6 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@rollup/rollup-linux-x64-gnu": "^4.54.0",
     "axios": "^1.21.1",
     "bootstrap": "^5.3.9",
     "react": "^19.3.1",
